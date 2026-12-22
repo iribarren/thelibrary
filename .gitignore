@@ -11,3 +11,6 @@ Thumbs.db
 /playwright-report/
 /blob-report/
 /.playwright/
+# Agent state: per developer and per tool, not shared knowledge
+.claude/agent-memory/
+.claude/settings.local.json
